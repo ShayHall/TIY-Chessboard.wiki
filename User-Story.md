@@ -44,7 +44,7 @@ console.log(board.join('\n'));
 ```
 3b.
 ```
-board[1][3] = board[3][3];
+board[3][3] = board[1][3];
 board[1][3] = ' ';
 console.log(board.join('\n'));  
 ```
@@ -52,18 +52,18 @@ console.log(board.join('\n'));
 _4. Bg2 Be7_  
 4a. 
 ```
-board[7][5] = board[6][6];
+board[6][6] = board[7][5];
 board[7][5] = ' ';
 console.log(board.join('\n'));
 ```
 
 4b.
 ```
-board[0][5] = board[1][4];
+board[1][4] = board[0][5];
 board[0][5] = ' ';
 console.log(board.join('\n'));
 ```
-
+## Continue from here.
 _5. Nf3 O-O_  
 2a. 
 ```
