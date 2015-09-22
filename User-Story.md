@@ -1,6 +1,7 @@
-### _[Josh Waitzkin](http://www.imdb.com/title/tt0108065/) can study a brilliant game of chess so that he can learn to play chess better._
+### EPIC _[Josh Waitzkin](http://www.imdb.com/title/tt0108065/) can study a brilliant game of chess so that he can learn to play chess better._
 
-* A [prodigy](https://youtu.be/rmHDhAohJlQ) can click a button so the prodigy can see the chess game will advance forward through the moves of the game.
+#### Bobby Fischer can move forward one move in the game so that Bobby can see how strategy advances.
+
   - Use the board array to create a board with the pieces in place for the beginning of the game.
   - Use CSS to create a 8X8 grid.
   - Use CSS to create icons of each piece.
