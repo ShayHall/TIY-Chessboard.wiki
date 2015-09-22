@@ -10,13 +10,13 @@
 _1. d4 Nf6_  
 1a. 
 ```
-board[6][3] = board[4][3];
-board[6][4] = ' ';
+board[4][3] = board[6][3];
+board[6][3] = ' ';
 console.log(board.join('\n'));
 ```
 1b.
 ```
-board[0][6] = board[2][5];
+board[2][5] = board[0][6];
 board[0][6] = ' ';
 console.log(board.join('\n'));
 ```
@@ -24,44 +24,43 @@ console.log(board.join('\n'));
 _2. c4 e6_  
 2a. 
 ```
-board[6][2] = board[4][2];
+board[4][2] = board[6][2];
 board[6][2] = ' ';
 console.log(board.join('\n'));
 ```
 2b.
 ```
-board[1][4] = board[2][4];
+board[2][4] = board[1][4];
 board[1][4] = ' ';
 console.log(board.join('\n'));
 ```
 
-###Continue fixing below here  
 _3. g3 d5_  
 3a. 
 ```
-board[][2] = board[4][2];
-board[6][2] = ' ';
+board[5][6] = board[6][6];
+board[6][6] = ' ';
 console.log(board.join('\n'));
 ```
 3b.
 ```
-board[1][4] = board[2][4];
-board[1][4] = ' ';
+board[1][3] = board[3][3];
+board[1][3] = ' ';
 console.log(board.join('\n'));  
 ```
 
 _4. Bg2 Be7_  
-2a. 
+4a. 
 ```
-board[][2] = board[4][2];
-board[6][2] = ' ';
+board[7][5] = board[6][6];
+board[7][5] = ' ';
 console.log(board.join('\n'));
 ```
 
-2b.
+4b.
 ```
-board[1][4] = board[2][4];
-board[1][4] = ' ';
+board[0][5] = board[1][4];
+board[0][5] = ' ';
 console.log(board.join('\n'));
 ```
 
