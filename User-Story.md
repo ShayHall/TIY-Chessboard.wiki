@@ -6,6 +6,7 @@
   - Use CSS to create a 8X8 grid.
   - Use CSS to create icons of each piece.
   - Create a function to advance pieces to each step.
+  - Create a clickable button (keyboard trigger?)
   - Create addEventListener to button to trigger the function to make next move.
 
 _1. d4 Nf6_  
